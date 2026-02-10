@@ -1,0 +1,4 @@
+# Solo excluir node_modules y .env; server/ debe subirse
+node_modules/
+.env
+.env.*

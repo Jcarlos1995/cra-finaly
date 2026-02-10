@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Variables de entorno (contienen contraseñas y secretos)
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.production.example
+client/.env.production
+functions/.env
+server/.env
+
+# Prisma
+server/prisma/migrations/*_migration_lock.toml
+
+# Build / logs
+dist/
+client/dist/
+*.log
+.DS_Store
+
+# PDFs subidos (contratos)
+server/uploads/contratos/*
+!server/uploads/contratos/.gitkeep
+server/uploads/hojas-clinicas/*
+!server/uploads/hojas-clinicas/.gitkeep
+
+# IDE
+.idea/
+.vscode/
